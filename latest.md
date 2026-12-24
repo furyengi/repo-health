@@ -1,57 +1,57 @@
-# Repo health - 2026-12-23
+# Repo health - 2026-12-24
 
 30 non-fork repos on [@furyengi](https://github.com/furyengi).
 
 | Repo | Lang | LoC | TODOs | Vulns (crit/high) | README | LICENSE | CI | Last push |
 |---|---|--:|--:|--:|:-:|:-:|:-:|--:|
-| [anything](https://github.com/furyengi/anything) | HTML | 174 | 0 | - | yes | **no** | **no** | 133d ago |
-| [biogate-pharma](https://github.com/furyengi/biogate-pharma) | TypeScript | 4043 | 0 | 2/7 | yes | **no** | **no** | 71d ago |
-| [chessbot-lab](https://github.com/furyengi/chessbot-lab) | TypeScript | 8674 | 0 | 4/14 | yes | **no** | **no** | 98d ago |
-| [coldbox-vault](https://github.com/furyengi/coldbox-vault) | - | 0 | 0 | - | **no** | **no** | **no** | 98d ago |
-| [evnar](https://github.com/furyengi/evnar) | TypeScript | 813 | 0 | - | yes | **no** | **no** | 133d ago |
-| [excuse-factory](https://github.com/furyengi/excuse-factory) | TypeScript | 749 | 0 | 3/16 | yes | **no** | **no** | 135d ago |
-| [folio](https://github.com/furyengi/folio) | TypeScript | 11506 | 0 | 6/10 | yes | yes | **no** | 96d ago |
-| [freelance-portal](https://github.com/furyengi/freelance-portal) | TypeScript | 163 | 0 | 2/11 | yes | **no** | **no** | 312d ago |
-| [furyengi](https://github.com/furyengi/furyengi) | - | 0 | 0 | - | yes | **no** | **no** | 113d ago |
-| [furyengi-is-a-dev-redirect](https://github.com/furyengi/furyengi-is-a-dev-redirect) | HTML | 73 | 0 | - | yes | **no** | **no** | 82d ago |
-| [furyengi.github.io](https://github.com/furyengi/furyengi.github.io) | HTML | 6955 | 0 | - | yes | **no** | **no** | 28d ago |
-| [gesturesend](https://github.com/furyengi/gesturesend) | C++ | 878 | 0 | - | yes | **no** | **no** | 307d ago |
-| [ignis](https://github.com/furyengi/ignis) | TypeScript | 5073 | 0 | 0/0 | yes | yes | yes | 115d ago |
-| [knockback](https://github.com/furyengi/knockback) | JavaScript | 10180 | 0 | 1/0 | yes | **no** | **no** | 71d ago |
-| [marigold-player](https://github.com/furyengi/marigold-player) | JavaScript | 5705 | 0 | 1/7 | yes | yes | yes | 70d ago |
-| [maze-genetic-algorithm](https://github.com/furyengi/maze-genetic-algorithm) | HTML | 1015 | 0 | - | yes | **no** | **no** | 138d ago |
-| [penny-pots](https://github.com/furyengi/penny-pots) | Rust | 3869 | 0 | - | yes | **no** | yes | 11d ago |
-| [pyre](https://github.com/furyengi/pyre) | Rust | 2714 | 0 | - | yes | yes | yes | 115d ago |
-| [repo-health](https://github.com/furyengi/repo-health) | JavaScript | 382 | 7 | - | yes | **no** | yes | 0d ago |
-| [runxr](https://github.com/furyengi/runxr) | HTML | 1862 | 0 | 1/2 | yes | **no** | **no** | 138d ago |
-| [runxr-test](https://github.com/furyengi/runxr-test) | - | 6 | 0 | - | yes | **no** | **no** | 305d ago |
-| [scalable-api](https://github.com/furyengi/scalable-api) | Python | 1130 | 0 | - | yes | **no** | yes | 135d ago |
-| [semesta](https://github.com/furyengi/semesta) | - | 0 | 0 | - | yes | **no** | **no** | 61d ago |
-| [simulation](https://github.com/furyengi/simulation) | TypeScript | 13198 | 0 | 2/3 | yes | yes | yes | 83d ago |
-| [stackprint](https://github.com/furyengi/stackprint) | HTML | 1 | 0 | - | yes | **no** | **no** | 135d ago |
-| [visual-builder](https://github.com/furyengi/visual-builder) | TypeScript | 33339 | 0 | 3/11 | yes | **no** | yes | 88d ago |
-| [webhook-billing-notifications](https://github.com/furyengi/webhook-billing-notifications) | HTML | 1017 | 0 | 0/0 | yes | **no** | **no** | 132d ago |
-| [where-to-watch](https://github.com/furyengi/where-to-watch) | HTML | 126 | 0 | - | yes | **no** | **no** | 98d ago |
-| [Will-Of-D](https://github.com/furyengi/Will-Of-D) | - | 1101 | 0 | - | **no** | **no** | **no** | 291d ago |
-| [Zephyrus](https://github.com/furyengi/Zephyrus) | - | 242442 | 12 | - | yes | yes | **no** | 364d ago |
+| [anything](https://github.com/furyengi/anything) | HTML | 174 | 0 | - | yes | **no** | **no** | 134d ago |
+| [biogate-pharma](https://github.com/furyengi/biogate-pharma) | TypeScript | 4043 | 0 | 2/7 | yes | **no** | **no** | 72d ago |
+| [chessbot-lab](https://github.com/furyengi/chessbot-lab) | TypeScript | 8674 | 0 | 4/14 | yes | **no** | **no** | 99d ago |
+| [coldbox-vault](https://github.com/furyengi/coldbox-vault) | - | 0 | 0 | - | **no** | **no** | **no** | 99d ago |
+| [evnar](https://github.com/furyengi/evnar) | TypeScript | 813 | 0 | - | yes | **no** | **no** | 134d ago |
+| [excuse-factory](https://github.com/furyengi/excuse-factory) | TypeScript | 749 | 0 | 3/16 | yes | **no** | **no** | 136d ago |
+| [folio](https://github.com/furyengi/folio) | TypeScript | 11506 | 0 | 6/10 | yes | yes | **no** | 97d ago |
+| [freelance-portal](https://github.com/furyengi/freelance-portal) | TypeScript | 163 | 0 | 2/11 | yes | **no** | **no** | 313d ago |
+| [furyengi](https://github.com/furyengi/furyengi) | - | 0 | 0 | - | yes | **no** | **no** | 114d ago |
+| [furyengi-is-a-dev-redirect](https://github.com/furyengi/furyengi-is-a-dev-redirect) | HTML | 73 | 0 | - | yes | **no** | **no** | 83d ago |
+| [furyengi.github.io](https://github.com/furyengi/furyengi.github.io) | HTML | 6955 | 0 | - | yes | **no** | **no** | 29d ago |
+| [gesturesend](https://github.com/furyengi/gesturesend) | C++ | 878 | 0 | - | yes | **no** | **no** | 308d ago |
+| [ignis](https://github.com/furyengi/ignis) | TypeScript | 5073 | 0 | 0/0 | yes | yes | yes | 116d ago |
+| [knockback](https://github.com/furyengi/knockback) | JavaScript | 10180 | 0 | 1/0 | yes | **no** | **no** | 72d ago |
+| [marigold-player](https://github.com/furyengi/marigold-player) | JavaScript | 5705 | 0 | 1/3 | yes | yes | yes | 71d ago |
+| [maze-genetic-algorithm](https://github.com/furyengi/maze-genetic-algorithm) | HTML | 1015 | 0 | - | yes | **no** | **no** | 139d ago |
+| [penny-pots](https://github.com/furyengi/penny-pots) | Rust | 3869 | 0 | - | yes | **no** | yes | 12d ago |
+| [pyre](https://github.com/furyengi/pyre) | Rust | 2714 | 0 | - | yes | yes | yes | 116d ago |
+| [repo-health](https://github.com/furyengi/repo-health) | JavaScript | 382 | 7 | - | yes | **no** | yes | 1d ago |
+| [runxr](https://github.com/furyengi/runxr) | HTML | 1862 | 0 | 1/2 | yes | **no** | **no** | 139d ago |
+| [runxr-test](https://github.com/furyengi/runxr-test) | - | 6 | 0 | - | yes | **no** | **no** | 306d ago |
+| [scalable-api](https://github.com/furyengi/scalable-api) | Python | 1130 | 0 | - | yes | **no** | yes | 136d ago |
+| [semesta](https://github.com/furyengi/semesta) | - | 0 | 0 | - | yes | **no** | **no** | 62d ago |
+| [simulation](https://github.com/furyengi/simulation) | TypeScript | 13198 | 0 | 2/3 | yes | yes | yes | 84d ago |
+| [stackprint](https://github.com/furyengi/stackprint) | HTML | 1 | 0 | - | yes | **no** | **no** | 136d ago |
+| [visual-builder](https://github.com/furyengi/visual-builder) | TypeScript | 33339 | 0 | 3/11 | yes | **no** | yes | 89d ago |
+| [webhook-billing-notifications](https://github.com/furyengi/webhook-billing-notifications) | HTML | 1017 | 0 | 0/0 | yes | **no** | **no** | 133d ago |
+| [where-to-watch](https://github.com/furyengi/where-to-watch) | HTML | 126 | 0 | - | yes | **no** | **no** | 99d ago |
+| [Will-Of-D](https://github.com/furyengi/Will-Of-D) | - | 1101 | 0 | - | **no** | **no** | **no** | 292d ago |
+| [Zephyrus](https://github.com/furyengi/Zephyrus) | - | 242442 | 12 | - | yes | yes | **no** | 365d ago |
 
 ## Needs attention
 
-- **freelance-portal** - 2 critical npm vulns; 11 high npm vulns; no LICENSE/CI; untouched 312d
+- **freelance-portal** - 2 critical npm vulns; 11 high npm vulns; no LICENSE/CI; untouched 313d
 - **biogate-pharma** - 2 critical npm vulns; 7 high npm vulns; no LICENSE/CI
 - **visual-builder** - 3 critical npm vulns; 11 high npm vulns; no LICENSE
 - **folio** - 6 critical npm vulns; 10 high npm vulns; no CI
 - **chessbot-lab** - 4 critical npm vulns; 14 high npm vulns; no LICENSE/CI
 - **excuse-factory** - 3 critical npm vulns; 16 high npm vulns; no LICENSE/CI
 - **runxr** - 1 critical npm vuln; 2 high npm vulns; no LICENSE/CI
-- **marigold-player** - 1 critical npm vuln; 7 high npm vulns
+- **marigold-player** - 1 critical npm vuln; 3 high npm vulns
 - **knockback** - 1 critical npm vuln; no LICENSE/CI
 - **simulation** - 2 critical npm vulns; 3 high npm vulns
 - **evnar** - no LICENSE/CI; 1 open issue/PR
-- **gesturesend** - no LICENSE/CI; untouched 307d
-- **Will-Of-D** - no README/LICENSE/CI; untouched 291d
-- **runxr-test** - no LICENSE/CI; untouched 305d
-- **Zephyrus** - no CI; untouched 364d
+- **gesturesend** - no LICENSE/CI; untouched 308d
+- **Will-Of-D** - no README/LICENSE/CI; untouched 292d
+- **runxr-test** - no LICENSE/CI; untouched 306d
+- **Zephyrus** - no CI; untouched 365d
 - **penny-pots** - no LICENSE
 - **repo-health** - no LICENSE
 - **furyengi.github.io** - no LICENSE/CI
@@ -185,7 +185,7 @@
 - Stacks: npm
 - License: MIT - stars 0 - open issues/PRs 0
 - Longest files: `src/js/player.js` (662), `src/js/views.js` (440), `main.js` (386)
-- npm audit: 7 moderate, 7 high, 1 critical
+- npm audit: 9 moderate, 3 high, 1 critical
 
 ### maze-genetic-algorithm
 
